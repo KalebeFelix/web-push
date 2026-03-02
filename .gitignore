@@ -1,0 +1,49 @@
+# ==============================
+# NODE (frontend + backend)
+# ==============================
+frontend/node_modules/
+backend/node_modules/
+node_modules/
+
+# ==============================
+# BUILD FILES
+# ==============================
+frontend/.next/
+frontend/out/
+backend/dist/
+portal_fretes/backend_portal/dist/
+portal_fretes/backend_portal/uploads/*
+
+backend/logs/
+portal_fretes/backend_portal/logs/
+
+# ==============================
+# TYPESCRIPT
+# ==============================
+*.tsbuildinfo
+
+# ==============================
+# ENV FILES
+# ==============================
+frontend/.env
+frontend/.env.local
+frontend/.env.prod
+
+backend/.env
+backend/.env.local
+backend/.env.prod
+portal_fretes/backend_portal/.env.prod
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ==============================
+# CACHE
+# ==============================
+.cache/
